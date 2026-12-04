@@ -1,29 +1,25 @@
 {
- "key": "417d8b60",
- "stars": 0,
- "contributions": 150,
- "repos": 9,
+ "key": "2c026ab1",
+ "stars": 2,
+ "contributions": 83,
+ "repos": 8,
  "followers": 0,
  "languages": [
   [
+   "Kotlin",
+   419684
+  ],
+  [
+   "Java",
+   181986
+  ],
+  [
    "Python",
-   187190
+   148118
   ],
   [
    "C++",
-   70219
-  ],
-  [
-   "HTML",
-   14311
-  ],
-  [
-   "JavaScript",
-   12747
-  ],
-  [
-   "CSS",
-   7610
+   88223
   ]
  ],
  "days": [
@@ -123,20 +119,60 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 22,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [],
  "all": [
+  {
+   "name": "tg-media-downloader",
+   "url": "https://github.com/Wano13158/tg-media-downloader",
+   "text": "Fast Telegram bot for downloading videos, photos, slideshows, and MP3 playlists (RAM-first, up to 2 GB)",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "poltava-light-app",
+   "url": "https://github.com/Wano13158/poltava-light-app",
+   "text": "Android app (Kotlin / Jetpack Compose) for Poltava (UA) power outage schedules with home widget, alerts, and Telegram update bot (@Poltava_light_app_bot)",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "glaz",
+   "url": "https://github.com/Wano13158/glaz",
+   "text": "Live gothic ASCII eye wallpaper for Hyprland (C++20, GTK4, gtk4-layer-shell, OpenGL) with PyQt6 tray controller",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "GrutFix",
+   "url": "https://github.com/Wano13158/GrutFix",
+   "text": "Telegram Xposed module (libxposed API 102) with Anti-Delete, No-Forwards & FLAG_SECURE bypass, AdBlock, and Ghost Mode",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
   {
    "name": "Wano13158",
    "url": "https://github.com/Wano13158/Wano13158",
@@ -149,61 +185,16 @@
   {
    "name": "Ha-poltava-power",
    "url": "https://github.com/Wano13158/Ha-poltava-power",
-   "text": "",
+   "text": "Home Assistant (HACS) integration for Poltava Oblast power outage schedules (UA)",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "ha-ilink-lamp",
-   "url": "https://github.com/Wano13158/ha-ilink-lamp",
-   "text": "Home Asistant module for lamp ilink",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "game",
-   "url": "https://github.com/Wano13158/game",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "light-watcher",
-   "url": "https://github.com/Wano13158/light-watcher",
-   "text": "light watcher on esp32",
-   "fork": false,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "shop",
-   "url": "https://github.com/Wano13158/shop",
-   "text": "shop",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
    "topics": []
   },
   {
    "name": "Console-deck",
    "url": "https://github.com/Wano13158/Console-deck",
-   "text": "Console-deck on arduino nano",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Clock_pi",
-   "url": "https://github.com/Wano13158/Clock_pi",
-   "text": "",
+   "text": "DIY 9-key hardware macro & launcher deck powered by Arduino (Serial) and Python (Pygame GUI + headless daemon)",
    "fork": false,
    "stars": 0,
    "language": "Python",
@@ -212,7 +203,7 @@
   {
    "name": "Bot",
    "url": "https://github.com/Wano13158/Bot",
-   "text": "",
+   "text": "Telegram channel submission & AI moderation bot powered by aiogram and Groq (LLM + Vision)",
    "fork": false,
    "stars": 0,
    "language": "Python",
