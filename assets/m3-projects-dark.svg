@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="476" viewBox="0 0 840 476" role="img" aria-label="Projects">
+  <rect width="840" height="476" rx="32" fill="#201b13"/>
+  <circle cx="52" cy="48" r="20" fill="#5d4200"/>
+  <text x="52" y="54" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">❖</text>
+  <text x="84" y="56" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="700">Projects</text>
+  <rect x="28" y="86" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="46" y="118" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">poltava-light-app</text>
+  <rect x="256.4" y="99" width="143.6" height="24" rx="12" fill="#5d4200"/>
+  <text x="328.2" y="115" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Kotlin · Compose</text>
+  <text x="46" y="145" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">Poltava power outage Android app, widget &amp; bot</text>
+  <rect x="426" y="86" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="444" y="118" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">GrutFix</text>
+  <rect x="669.6" y="99" width="128.39999999999998" height="24" rx="12" fill="#5d4200"/>
+  <text x="733.8" y="115" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Java · LSPosed</text>
+  <text x="444" y="145" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">Telegram Xposed: Anti-Delete, Ghost Mode, AdBlock</text>
+  <rect x="28" y="180" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="46" y="212" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">glaz</text>
+  <rect x="271.6" y="193" width="128.39999999999998" height="24" rx="12" fill="#5d4200"/>
+  <text x="335.8" y="209" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">C++20 · OpenGL</text>
+  <text x="46" y="239" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">Live gothic ASCII eye wallpaper for Hyprland</text>
+  <rect x="426" y="180" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="444" y="212" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">tg-media-downloader</text>
+  <rect x="677.2" y="193" width="120.8" height="24" rx="12" fill="#5d4200"/>
+  <text x="737.6" y="209" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Python · 2 GB</text>
+  <text x="444" y="239" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">Fast RAM-first Telegram video &amp; MP3 downloader</text>
+  <rect x="28" y="274" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="46" y="306" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Ha-poltava-power</text>
+  <rect x="279.2" y="287" width="120.8" height="24" rx="12" fill="#5d4200"/>
+  <text x="339.59999999999997" y="303" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Python · HACS</text>
+  <text x="46" y="333" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">Home Assistant integration for outage schedules</text>
+  <rect x="426" y="274" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="444" y="306" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Console-deck</text>
+  <rect x="654.4" y="287" width="143.6" height="24" rx="12" fill="#5d4200"/>
+  <text x="726.1999999999999" y="303" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Arduino · Python</text>
+  <text x="444" y="333" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">DIY 9-key hardware macro &amp; launcher deck</text>
+  <rect x="28" y="368" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="46" y="400" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Bot / I-want-wings</text>
+  <rect x="271.6" y="381" width="128.39999999999998" height="24" rx="12" fill="#5d4200"/>
+  <text x="335.8" y="397" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">aiogram · Groq</text>
+  <text x="46" y="427" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">AI moderation &amp; chat Telegram bots</text>
+  <rect x="426" y="368" width="386" height="82" rx="20" fill="#2e2921"/>
+  <text x="444" y="400" fill="#ebe1d4" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Linux / Zig / Tools</text>
+  <rect x="684.8" y="381" width="113.19999999999999" height="24" rx="12" fill="#5d4200"/>
+  <text x="741.4" y="397" fill="#ffdea3" text-anchor="middle" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Zig · SM7325</text>
+  <text x="444" y="427" fill="#d3c5b2" font-family="'Google Sans', 'Roboto', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="400">ezfetch, zd, zl, debian-redwood, Vortex, wled</text>
+</svg>
