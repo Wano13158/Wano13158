@@ -1,8 +1,8 @@
 {
- "key": "51e20138",
- "stars": 2,
- "contributions": 85,
- "repos": 8,
+ "key": "6dd2d778",
+ "stars": 4,
+ "contributions": 104,
+ "repos": 10,
  "followers": 0,
  "languages": [
   [
@@ -10,16 +10,20 @@
    419684
   ],
   [
+   "Python",
+   234983
+  ],
+  [
    "Java",
    181986
   ],
   [
-   "Python",
-   148118
-  ],
-  [
    "C++",
    130705
+  ],
+  [
+   "HTML",
+   13277
   ]
  ],
  "days": [
@@ -114,17 +118,21 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 2
  },
  "pins": [],
@@ -134,8 +142,26 @@
    "url": "https://github.com/Wano13158/tg-media-downloader",
    "text": "Fast Telegram bot for downloading videos, photos, slideshows, and MP3 playlists (RAM-first, up to 2 GB)",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "groot-downloader-gui",
+   "url": "https://github.com/Wano13158/groot-downloader-gui",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Wano13158.github.io",
+   "url": "https://github.com/Wano13158/Wano13158.github.io",
+   "text": "Personal profile & links site (Material 3 Expressive)",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   },
   {
